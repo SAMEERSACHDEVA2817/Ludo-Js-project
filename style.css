@@ -1,0 +1,240 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a2e;
+}
+
+
+.ludo-container {
+    margin: 20px auto;
+    width: 450px;
+}
+
+.ludo-container .ludo {
+    width: 100%;
+    height: 450px;
+    background-image: url(Ludo_Board.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.player-pieces {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: 10;
+}
+
+.player-piece {
+    width: 3%;
+    height: 3%;
+    border: 2px solid;
+    border-radius: 50%;
+    position: absolute;
+    margin-top: 7%;
+    margin-left: 6%;
+    transition: all .2s;
+    z-index: 1;
+}
+
+.player-piece.highlight {
+    cursor: pointer;
+    border: 2px dashed;
+    animation: spin 1s infinite linear;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(180deg) scale(1.4);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+[player-id="P1"].player-piece {
+    background-color: #0080ff;
+}
+
+[player-id="P2"].player-piece {
+    background-color: #e32736;
+}
+
+[player-id="P3"].player-piece {
+    background-color: #00a86b;
+}
+
+[player-id="P4"].player-piece {
+    background-color: #ffd500;
+}
+
+.player-base {
+    width: 35%;
+    height: 35%;
+    position: absolute;
+    border: 27px solid;
+    margin-right: 40px;
+}
+
+.player-bases [player-id="P1"].player-base {
+    bottom: 26px;
+    left: 28.5px;
+    border-color: #0080ff;
+}
+
+.player-bases [player-id="P2"].player-base {
+    top: 28px;
+    left: 28px;
+    border-color: #e32736;
+}
+
+.player-bases [player-id="P3"].player-base {
+    top: 28px;
+    right: -14px;
+    border-color: #00a86b;
+}
+
+.player-bases [player-id="P4"].player-base {
+    bottom: 26px;
+    right: -14px;
+    border-color: #ffd500;
+}
+
+.player-base.highlight {
+    animation: border-blink .8s infinite ease-in-out
+}
+
+@keyframes border-blink {
+    50% {
+        border-color: rgba(255, 255, 255, 0.8);
+    }
+}
+
+.btn {
+    padding: 8px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+}
+
+.btn-dice {
+    background-color: #009d60;
+    color: white;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.dice-value {
+    font-size: 24px;
+    font-weight: 800;
+    min-width: 48px;
+    text-align: center;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    background-color: #333;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* Box background color per player */
+.dice-value[data-player="P1"] {
+    background-color: #0080ff;
+    border-color: #0055cc;
+}
+
+.dice-value[data-player="P2"] {
+    background-color: #e32736;
+    border-color: #a81b27;
+}
+
+.dice-value[data-player="P3"] {
+    background-color: #00a86b;
+    border-color: #007a4d;
+}
+
+.dice-value[data-player="P4"] {
+    background-color: #e6be00;
+    border-color: #b08f00;
+    color: #222;
+}
+
+.active-player {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    background-color: #333;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.active-player span {
+    font-weight: 800;
+}
+
+/* Box background color per player */
+.active-player[data-player="P1"] {
+    background-color: #0080ff;
+    border-color: #0055cc;
+}
+
+.active-player[data-player="P2"] {
+    background-color: #e32736;
+    border-color: #a81b27;
+}
+
+.active-player[data-player="P3"] {
+    background-color: #00a86b;
+    border-color: #007a4d;
+}
+
+.active-player[data-player="P4"] {
+    background-color: #e6be00;
+    border-color: #b08f00;
+    color: #222;
+}
+
+.btn-reset {
+    background-color: #e32736;
+    color: white;
+}
+
+.info-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.btn-home {
+    text-decoration: none;
+    color: white;
+    background-color: #444;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-home:hover {
+    background-color: #666;
+}

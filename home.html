@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo - Home</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #1a1a2e;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 900;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.55);
+            margin-bottom: 40px;
+        }
+
+        .color-dots {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .dot {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+        }
+
+        .btn-play {
+            padding: 16px 48px;
+            background: #009d60;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: background 0.2s, transform 0.15s;
+        }
+
+        .btn-play:hover {
+            background: #00c97a;
+            transform: translateY(-2px);
+        }
+
+        .rules {
+            margin-top: 40px;
+            max-width: 360px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 20px 24px;
+            text-align: left;
+        }
+
+        .rules h2 {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .rules li {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.8;
+            margin-left: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="logo">🎲</div>
+    <h1>LUDO</h1>
+    <p>Roll the dice. Race to home. Beat your friends!</p>
+
+    <div class="color-dots">
+        <div class="dot" style="background:#0080ff"></div>
+        <div class="dot" style="background:#e32736"></div>
+        <div class="dot" style="background:#00a86b"></div>
+        <div class="dot" style="background:#ffd500"></div>
+    </div>
+
+    <a href="index.html" class="btn-play">▶ Play Now</a>
+
+    <div class="rules">
+        <h2>📖 How to Play</h2>
+        <ul>
+            <li>Roll a 6 to move a piece out of base</li>
+            <li>Move pieces around the board clockwise</li>
+            <li>Land on opponents to send them back</li>
+            <li>First to get all 4 pieces home wins!</li>
+        </ul>
+    </div>
+
+</body>
+
+</html>
